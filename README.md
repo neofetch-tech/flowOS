@@ -86,7 +86,7 @@ Everything runs locally.
 # 🚀 Installation
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/FlowOS.git
+git clone https://github.com/neofetch-tech/FlowOS.git
 
 cd FlowOS
 
