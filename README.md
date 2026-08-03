@@ -10,9 +10,9 @@ A modern desktop dashboard built with **Rust**, **Tauri**, **React** and **TypeS
 
 Designed for developers who want a clean, beautiful and completely local system monitor.
 
-![License](https://img.shields.io/github/license/YOUR_USERNAME/FlowOS?style=for-the-badge)
-![Stars](https://img.shields.io/github/stars/YOUR_USERNAME/FlowOS?style=for-the-badge)
-![Issues](https://img.shields.io/github/issues/YOUR_USERNAME/FlowOS?style=for-the-badge)
+![License](https://img.shields.io/github/license/neofetch-tech/FlowOS?style=for-the-badge)
+![Stars](https://img.shields.io/github/stars/neofetch-tech/FlowOS?style=for-the-badge)
+![Issues](https://img.shields.io/github/issues/neofetch-tech/FlowOS?style=for-the-badge)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust)
 ![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=for-the-badge&logo=tauri&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
