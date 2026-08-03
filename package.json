@@ -1,0 +1,17 @@
+{
+  "name": "flowos",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @flowos/desktop",
+    "build": "npm run build -w @flowos/desktop",
+    "tauri": "npm run tauri -w @flowos/desktop"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
