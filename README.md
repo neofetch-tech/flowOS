@@ -1,7 +1,6 @@
 <div align="center">
 
-<img src="
-" width="128" alt="FlowOS Logo"/>
+<img src="" width="128" alt="FlowOS Logo"/>
 
 # FlowOS
 
