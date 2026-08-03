@@ -1,0 +1,1 @@
+{"root":["./src/main.tsx","./src/vite-env.d.ts","./src/components/metricsdashboard.tsx","./src/components/processlist.tsx","./src/hooks/useflowos.ts","./src/lib/i18n.tsx","./src/lib/tauri.ts","./src/pages/dashboardpage.tsx","./src/types/system.ts"],"version":"5.9.3"}

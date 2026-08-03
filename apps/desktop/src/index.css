@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 220 12% 7%;
+  --foreground: 220 14% 96%;
+  --card: 220 12% 11%;
+  --card-foreground: 220 14% 96%;
+  --primary: 216 100% 65%;
+  --primary-foreground: 220 18% 8%;
+  --secondary: 220 10% 17%;
+  --secondary-foreground: 220 14% 96%;
+  --muted: 220 10% 15%;
+  --muted-foreground: 220 9% 65%;
+  --accent: 220 10% 19%;
+  --accent-foreground: 220 14% 96%;
+  --destructive: 0 72% 58%;
+  --border: 220 9% 23%;
+  --radius: 1rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", sans-serif;
+  background: radial-gradient(ellipse 80% 55% at 50% -10%, hsl(216 35% 20% / 0.65), transparent), hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--secondary));
+  border-radius: 999px;
+}
+
+.app-shell { background: linear-gradient(120deg, hsl(220 12% 7% / .96), hsl(220 12% 10% / .92)); }
+.apple-card { transition: transform .24s ease, border-color .24s ease, background .24s ease; }
+.apple-card:hover { transform: translateY(-2px); border-color: hsl(var(--primary) / .35); background: hsl(var(--card) / .96); }
+.process-row { transition: background .18s ease, transform .18s ease; }
+.process-row:hover { transform: translateX(2px); background: hsl(0 0% 100% / .06); }
+.flowos-mark { position: relative; display: grid; height: 38px; width: 38px; place-items: center; overflow: hidden; border: 1px solid hsl(0 0% 100% / .17); border-radius: 13px; background: linear-gradient(145deg, hsl(220 12% 27%), hsl(220 13% 10%)); box-shadow: inset 0 1px 0 hsl(0 0% 100% / .14), 0 7px 22px hsl(0 0% 0% / .28); }
+.flowos-mark span { position: absolute; border: 1.5px solid hsl(0 0% 100% / .9); border-radius: 999px; }
+.flowos-mark span:nth-child(1) { width: 20px; height: 20px; opacity: .9; }
+.flowos-mark span:nth-child(2) { width: 12px; height: 12px; border-color: hsl(var(--primary)); }
+.flowos-mark span:nth-child(3) { width: 4px; height: 4px; border: 0; background: hsl(0 0% 100%); box-shadow: 0 0 12px hsl(var(--primary)); }
+.language-select { height: 32px; border: 1px solid hsl(var(--border)); border-radius: 10px; background: hsl(0 0% 100% / .035); padding: 0 8px; color: hsl(var(--foreground)); font-size: 12px; outline: none; transition: background .2s ease; }
+.language-select:hover, .language-select:focus { background: hsl(0 0% 100% / .08); }
+@keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+.animate-rise { animation: rise .45s ease-out both; }
+.animate-rise-delay { animation: rise .5s .08s ease-out both; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
