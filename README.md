@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/neofetch-tech/flowOS/logo.png" width="128" alt="FlowOS Logo"/>
+<img src="./logo.png" width="128" alt="FlowOS Logo">
 
 # FlowOS
 
