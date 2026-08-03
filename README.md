@@ -61,7 +61,7 @@ Everything runs locally.
 
 <p align="center">
 
-<img src="<img width="1280" height="829" alt="image" src="https://github.com/user-attachments/assets/d2e00ab8-70eb-4185-bf3a-c1c1aab42a7e" width="900"/>
+<img width="1280" height="829" alt="image" src="https://github.com/user-attachments/assets/d2e00ab8-70eb-4185-bf3a-c1c1aab42a7e" width="900"/>
 
 </p>
 
